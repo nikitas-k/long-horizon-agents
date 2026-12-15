@@ -1,0 +1,14 @@
+{
+  "s1": {
+    "sha256": "1b7ef5f3235eb57ccdd8079913f083b80be2361ef56ab40a8cdfdea418cc159c",
+    "bytes": 968
+  },
+  "s2": {
+    "sha256": "89e4b8e6bd1e05ecee8df99c01eb5de9b9f7e2313e6c193b37cb490cbe3526f0",
+    "bytes": 686
+  },
+  "s3": {
+    "sha256": "27c038bc1f56f573c70921f9139c77456af4bb3ff844a51376ddb1e94fb6c135",
+    "bytes": 37
+  }
+}
