@@ -18,7 +18,7 @@ Contents: [1 Problem](#1-problem--horizon-constraints) · [2 Architecture](#2-sy
 
 ## 0. The workload
 
-A public-source evidence review. One operator question, four parallel workers, each told to treat every conclusion as a hypothesis and to look for disconfirming evidence before keeping it. Workers searched eight source families: standards-body and government documents, public registries, conference abstracts, journal papers, corporate filings, call transcripts, disclosure statements, and patents or news. Every claim in a worker's report had to be labelled `VERIFIED` (URL, date, quote) or `INFERENCE` (with a confidence level).
+A public-source evidence review for commercial due-diligence. One operator question, four parallel workers, each told to treat every conclusion as a hypothesis and to look for disconfirming evidence before keeping it. Workers searched eight source families: standards-body and government documents, public registries, conference abstracts, journal papers, corporate filings, call transcripts, disclosure statements, and patents or news. Every claim in a worker's report had to be labelled `VERIFIED` (URL, date, quote) or `INFERENCE` (with a confidence level).
 
 | Fact | Value | Basis |
 |---|---|---|
