@@ -1,5 +1,12 @@
 # Long-horizon, multi-agent evidence runs: architecture, audit gates and failure modes
 
+> **TL;DR / Key findings**
+>
+> - **What ran:** four parallel workers on one public-source evidence review: 72 worker-minutes in 20.3 minutes of wall-clock (about 3.6x), at roughly 100 to 135 tool operations per worker (self-reported by three of four).
+> - **What broke:** 2 of 12 spot-checked claim groups were wrong: a date one day off, and an attribution stronger than its source. No verbatim-quote or numeric group failed. The sample is small, so this shows where errors cluster, not a rate.
+> - **What was built:** deterministic gates `G0` to `G6` in `ledger_check.py` (schema, SHA-256 snapshot pinning, verbatim quote, number, date, conflict and inference-basis checks), running in 0.8 s. They were built after the run and executed only on fictional data. The real run had manual spot-checks only.
+> - **Takeaway:** move state and verification into code, and reserve human review for the one thing code cannot check: whether a genuine quote supports the claim, which in the run meant attribution. This is a design conclusion from one run, not a validated result.
+
 Engineering notes from one 20-minute, four-worker research run, de-identified. The subject matter, organisations, people and deliverables are removed on purpose; what remains is the workload shape, the control structure and what went wrong.
 
 **Status: one run (n=1).** Three labels are used throughout:
